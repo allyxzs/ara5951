@@ -1,0 +1,10 @@
+name: ara5951
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Agroforestry & Woodland Organizer — Record of planted trees and growth (ARA 5951, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5951:
+    main: src/main.cr
